@@ -5,9 +5,65 @@ file with the food products sold in one country, so barcode scanning and food se
 internet. The app downloads `packs.json` from the latest release and then the pack for the user's
 country.
 
-| Pack | Country |
-| --- | --- |
-| `ro.db` | România |
+Each pack keeps up to 20,000 products of its country (the ones scanned most on Open Food Facts),
+so search stays fast on the phone and every pack is under 50 MB. Products outside a pack are still
+found online.
+
+| Pack | Country | Products |
+| --- | --- | --: |
+| `ae.db` | الإمارات | 5,028 |
+| `ar.db` | Argentina | 6,978 |
+| `at.db` | Österreich | 19,779 |
+| `au.db` | Australia | 19,850 |
+| `be.db` | België / Belgique | 19,778 |
+| `bg.db` | България | 12,054 |
+| `br.db` | Brasil | 19,808 |
+| `ca.db` | Canada | 19,942 |
+| `ch.db` | Schweiz / Suisse / Svizzera | 19,912 |
+| `cl.db` | Chile | 5,142 |
+| `co.db` | Colombia | 5,769 |
+| `cz.db` | Česko | 15,684 |
+| `de.db` | Deutschland | 19,936 |
+| `dk.db` | Danmark | 19,825 |
+| `ee.db` | Eesti | 6,009 |
+| `es.db` | España | 19,855 |
+| `fi.db` | Suomi | 19,872 |
+| `fr.db` | France | 19,950 |
+| `gb.db` | United Kingdom | 19,786 |
+| `gr.db` | Ελλάδα | 9,347 |
+| `hk.db` | 香港 | 4,146 |
+| `hr.db` | Hrvatska | 5,965 |
+| `hu.db` | Magyarország | 9,390 |
+| `ie.db` | Ireland | 19,450 |
+| `il.db` | ישראל | 7,458 |
+| `in.db` | India | 10,543 |
+| `it.db` | Italia | 19,805 |
+| `jp.db` | 日本 | 19,946 |
+| `lt.db` | Lietuva | 7,315 |
+| `lu.db` | Lëtzebuerg | 9,961 |
+| `lv.db` | Latvija | 4,019 |
+| `ma.db` | المغرب / Maroc | 10,000 |
+| `mx.db` | México | 13,183 |
+| `nl.db` | Nederland | 19,753 |
+| `no.db` | Norge | 19,928 |
+| `nz.db` | New Zealand | 13,434 |
+| `ph.db` | Pilipinas | 4,456 |
+| `pl.db` | Polska | 19,550 |
+| `pt.db` | Portugal | 15,812 |
+| `re.db` | La Réunion | 3,451 |
+| `ro.db` | România | 13,630 |
+| `rs.db` | Srbija | 3,618 |
+| `ru.db` | Россия | 16,582 |
+| `sa.db` | السعودية | 5,630 |
+| `se.db` | Sverige | 19,781 |
+| `sg.db` | Singapore | 6,733 |
+| `si.db` | Slovenija | 3,894 |
+| `sk.db` | Slovensko | 5,667 |
+| `th.db` | ประเทศไทย | 8,539 |
+| `tr.db` | Türkiye | 5,777 |
+| `ua.db` | Україна | 5,374 |
+| `us.db` | United States | 19,942 |
+| `za.db` | South Africa | 6,291 |
 
 ## Contents
 
